@@ -1,7 +1,6 @@
 # OS & Editor files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 
 # Dependencies & build outputs (if using local preview tooling)
@@ -13,6 +12,6 @@ coverage/
 
 # Logs & environment files
 *.log
-.env*
 !.env.example
 .aistudio/
+config.bat
